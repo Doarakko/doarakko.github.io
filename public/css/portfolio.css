@@ -59,32 +59,39 @@ a.tile:focus-visible {
 }
 
 .hero {
-  grid-column: span 2;
+  grid-column: 1 / span 2;
+  grid-row: 1 / span 2;
   background: var(--yellow);
-  padding: 32px;
+  padding: 40px;
   display: flex;
   flex-direction: column;
+  justify-content: space-between;
   gap: 24px;
 }
 
 .avatar {
-  width: 104px;
-  height: 104px;
+  width: 128px;
+  height: 128px;
   border-radius: 50%;
   object-fit: cover;
   border: 3px solid var(--ink);
 }
 
 .hero-title {
-  font-size: 72px;
+  font-size: 86px;
   line-height: 0.95;
   font-weight: 800;
-  letter-spacing: -2.5px;
+  letter-spacing: -3px;
+}
+
+/* Keep the emoji on the name's line while the hero is wide enough */
+.hero-name {
+  white-space: nowrap;
 }
 
 .hero-sub {
   margin-top: 16px;
-  font-size: 20px;
+  font-size: 22px;
   font-weight: 500;
 }
 
@@ -95,7 +102,8 @@ a.tile:focus-visible {
 }
 
 .feature-wide {
-  grid-column: span 2;
+  grid-column: 3 / span 2;
+  grid-row: 1;
 }
 
 .feature-img {
@@ -124,10 +132,10 @@ a.tile:focus-visible {
   font-weight: 500;
 }
 
-/* Links sit in their own tile so new ones just wrap onto another row */
+/* Links get their own full-width row so new ones just wrap onto another line */
 .links {
-  grid-column: 1 / span 2;
-  grid-row: 2;
+  grid-column: 1 / -1;
+  grid-row: 3;
   padding: 24px 28px;
   display: flex;
   flex-direction: column;
@@ -136,7 +144,7 @@ a.tile:focus-visible {
 
 .links-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
   gap: 12px;
 }
 
@@ -282,6 +290,13 @@ a.tile:focus-visible {
   padding-top: 16px;
 }
 
+@media (max-width: 1100px) {
+  .hero-title {
+    font-size: 64px;
+    letter-spacing: -2px;
+  }
+}
+
 @media (max-width: 860px) {
   .bento {
     grid-template-columns: 1fr;
@@ -315,8 +330,18 @@ a.tile:focus-visible {
     padding: 24px;
   }
 
+  .avatar {
+    width: 104px;
+    height: 104px;
+  }
+
   .hero-title {
     font-size: 52px;
+    letter-spacing: -1.5px;
+  }
+
+  .hero-name {
+    white-space: normal;
   }
 
   .section-title {
