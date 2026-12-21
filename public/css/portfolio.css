@@ -62,11 +62,31 @@ a.tile:focus-visible {
   grid-column: 1 / span 2;
   grid-row: 1 / span 2;
   background: var(--yellow);
-  padding: 40px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Photo fills the top half; the avatar straddles its bottom edge */
+.hero-photo {
+  flex: 1 1 0;
+  min-height: 200px;
+  background: #111 url(/img/hero.webp) center / cover no-repeat;
+  border-bottom: 3px solid var(--ink);
+}
+
+.hero-body {
+  flex: 1 1 0;
+  padding: 0 40px 40px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   gap: 24px;
+}
+
+.hero .avatar {
+  margin-top: -67px;
+  position: relative;
 }
 
 .avatar {
@@ -84,10 +104,6 @@ a.tile:focus-visible {
   letter-spacing: -3px;
 }
 
-/* Keep the emoji on the name's line while the hero is wide enough */
-.hero-name {
-  white-space: nowrap;
-}
 
 .hero-sub {
   margin-top: 16px;
@@ -312,6 +328,15 @@ a.tile:focus-visible {
     order: -2;
   }
 
+  .hero-photo {
+    flex: none;
+    height: 220px;
+  }
+
+  .hero-body {
+    flex: none;
+  }
+
   .links {
     order: -1;
   }
@@ -326,8 +351,12 @@ a.tile:focus-visible {
     padding: 24px 16px 48px;
   }
 
-  .hero {
-    padding: 24px;
+  .hero-body {
+    padding: 0 24px 24px;
+  }
+
+  .hero .avatar {
+    margin-top: -55px;
   }
 
   .avatar {
@@ -340,9 +369,6 @@ a.tile:focus-visible {
     letter-spacing: -1.5px;
   }
 
-  .hero-name {
-    white-space: normal;
-  }
 
   .section-title {
     font-size: 32px;
