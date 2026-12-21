@@ -7,370 +7,235 @@
   <link rel="icon" href="/img/favicon.ico">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <script src="https://unpkg.com/lucide@latest"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Noto+Sans+JP:wght@500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/portfolio.css">
 </head>
 <body>
-  <!-- Header -->
-  <header class="header">
-    <a href="/" class="logo">Doarakko</a>
-  </header>
+  <main class="page">
+    <div class="bento">
+      <section class="tile hero" id="about">
+        <img src="/img/avatar.jpg" alt="Doarakko" class="avatar">
+        <div>
+          <h1 class="hero-title">Hi, I'm<br>Doarakko ⚽️</h1>
+          <p class="hero-sub">I like sushi without wasabi.</p>
+        </div>
+      </section>
+      <a href="https://pokefit.club/" class="tile feature feature-wide" target="_blank" rel="noopener">
+        <img src="/img/pokefit.png" alt="PokeFit" class="feature-img">
+        <div class="feature-body">
+          <h2 class="feature-title">PokeFit</h2>
+          <p class="feature-desc">Find the Pok&eacute;mon closest in height and weight to you.</p>
+        </div>
+      </a>
+      <a href="https://jumpkabu.1o6.workers.dev/" class="tile feature" target="_blank" rel="noopener">
+        <img src="/img/jumpkabu.png" alt="Jumpkabu" class="feature-img">
+        <div class="feature-body">
+          <h2 class="feature-title">Jumpkabu</h2>
+          <p class="feature-desc">A free-to-play stock game where Weekly Sh&#333;nen Jump series' prices move with their table-of-contents order.</p>
+        </div>
+      </a>
+      <a href="https://telemise.1o6.workers.dev/" class="tile feature" target="_blank" rel="noopener">
+        <img src="/img/telemise.png" alt="telemise" class="feature-img">
+        <div class="feature-body">
+          <h2 class="feature-title">telemise</h2>
+          <p class="feature-desc">Find restaurants featured on Japanese TV shows by area, cuisine, program, and air date.</p>
+        </div>
+      </a>
+      <section class="tile links" id="links">
+        <h2 class="tile-title">Links</h2>
+        <div class="links-grid">
+          <a href="https://github.com/Doarakko" class="tile link link-github" target="_blank" rel="noopener"><strong>GitHub</strong><span aria-hidden="true">↗</span></a>
+          <a href="https://twitter.com/dodododoarakko" class="tile link link-x" target="_blank" rel="noopener"><strong>X</strong><span aria-hidden="true">↗</span></a>
+          <a href="https://zenn.dev/peperoncicicino" class="tile link link-zenn" target="_blank" rel="noopener"><strong>Zenn</strong><span aria-hidden="true">↗</span></a>
+          <a href="https://doarakko.hatenablog.com/" class="tile link link-hatena" target="_blank" rel="noopener"><strong>Hatena Blog</strong><span aria-hidden="true">↗</span></a>
+          <a href="https://qiita.com/Doarakko" class="tile link link-qiita" target="_blank" rel="noopener"><strong>Qiita</strong><span aria-hidden="true">↗</span></a>
+          <a href="https://speakerdeck.com/doarakko" class="tile link link-speakerdeck" target="_blank" rel="noopener"><strong>Speaker Deck</strong><span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+    </div>
 
-  <main class="container">
-  <!-- Hero -->
-  <section class="hero" id="about">
-    <img src="/img/avatar.jpg" alt="avatar" class="avatar">
-    <div class="hero-text">
-      <h1 class="hero-title">Hi, I'm Doarakko ⚽️</h1>
-      <p class="hero-sub">I like sushi without wasabi.</p>
-    </div>
-  </section>
+    <section class="tile writing" id="blog">
+      <h2 class="tile-title">Writing</h2>
+      <a href="https://devblog.thebase.in/entry/2025/04/23/110000" class="post" target="_blank" rel="noopener"><span class="post-title">フルサイクルエンジニアとしてどう事業に貢献するか</span><span class="post-meta">BASE Product Team Blog · 2025.04 ↗</span></a>
+      <a href="https://devblog.thebase.in/entry/2024/05/20/110000" class="post" target="_blank" rel="noopener"><span class="post-title">異なるチームでリーダーを務めて感じた役割の変化</span><span class="post-meta">BASE Product Team Blog · 2024.05 ↗</span></a>
+      <a href="https://devblog.thebase.in/entry/work-happy" class="post" target="_blank" rel="noopener"><span class="post-title">職場を明るくする</span><span class="post-meta">BASE Product Team Blog · 2023.12 ↗</span></a>
+    </section>
 
-  <!-- Links -->
-  <section class="links-section" id="links">
-    <h2 class="section-title">Links</h2>
-    <div class="links-grid">
-      <a href="https://github.com/Doarakko" class="link-card" target="_blank" rel="noopener">
-        <div class="link-icon" style="background:#1A1918">
-          <i data-lucide="github"></i>
-        </div>
-        <div class="link-text">
-          <span class="link-name">GitHub</span>
-          <span class="link-desc">@Doarakko</span>
-        </div>
-        <i data-lucide="arrow-up-right" class="link-arrow"></i>
-      </a>
-      <a href="https://twitter.com/dodododoarakko" class="link-card" target="_blank" rel="noopener">
-        <div class="link-icon" style="background:#1DA1F2">
-          <i data-lucide="twitter"></i>
-        </div>
-        <div class="link-text">
-          <span class="link-name">X / Twitter</span>
-          <span class="link-desc">@dodododoarakko</span>
-        </div>
-        <i data-lucide="arrow-up-right" class="link-arrow"></i>
-      </a>
-      <a href="https://zenn.dev/peperoncicicino" class="link-card" target="_blank" rel="noopener">
-        <div class="link-icon" style="background:#3EA8FF">
-          <i data-lucide="pen-line"></i>
-        </div>
-        <div class="link-text">
-          <span class="link-name">Zenn</span>
-          <span class="link-desc">@peperoncicicino</span>
-        </div>
-        <i data-lucide="arrow-up-right" class="link-arrow"></i>
-      </a>
-    </div>
-    <div class="links-grid" style="margin-top:16px">
-      <a href="https://doarakko.hatenablog.com/" class="link-card" target="_blank" rel="noopener">
-        <div class="link-icon" style="background:#4A4A4A">
-          <i data-lucide="notebook-pen"></i>
-        </div>
-        <div class="link-text">
-          <span class="link-name">Hatena Blog</span>
-          <span class="link-desc">Blog</span>
-        </div>
-        <i data-lucide="arrow-up-right" class="link-arrow"></i>
-      </a>
-      <a href="https://qiita.com/Doarakko" class="link-card" target="_blank" rel="noopener">
-        <div class="link-icon" style="background:#55C500">
-          <i data-lucide="file-code-2"></i>
-        </div>
-        <div class="link-text">
-          <span class="link-name">Qiita</span>
-          <span class="link-desc">@Doarakko</span>
-        </div>
-        <i data-lucide="arrow-up-right" class="link-arrow"></i>
-      </a>
-      <a href="https://speakerdeck.com/doarakko" class="link-card" target="_blank" rel="noopener">
-        <div class="link-icon" style="background:#009287">
-          <i data-lucide="presentation"></i>
-        </div>
-        <div class="link-text">
-          <span class="link-name">Speaker Deck</span>
-          <span class="link-desc">Slides</span>
-        </div>
-        <i data-lucide="arrow-up-right" class="link-arrow"></i>
-      </a>
-    </div>
-  </section>
-
-  <!-- Blog -->
-  <section class="links-section" id="blog">
-    <h2 class="section-title">Blog</h2>
-    <div class="links-grid">
-      <a href="https://devblog.thebase.in/entry/2025/04/23/110000" class="link-card" target="_blank" rel="noopener">
-        <div class="link-icon" style="background:#00A4DE">
-          <i data-lucide="file-text"></i>
-        </div>
-        <div class="link-text">
-          <span class="link-name">フルサイクルエンジニアとしてどう事業に貢献するか</span>
-          <span class="link-desc">BASE Product Team Blog</span>
-        </div>
-        <i data-lucide="arrow-up-right" class="link-arrow"></i>
-      </a>
-      <a href="https://devblog.thebase.in/entry/2024/05/20/110000" class="link-card" target="_blank" rel="noopener">
-        <div class="link-icon" style="background:#00A4DE">
-          <i data-lucide="file-text"></i>
-        </div>
-        <div class="link-text">
-          <span class="link-name">異なるチームでリーダーを務めて感じた役割の変化</span>
-          <span class="link-desc">BASE Product Team Blog</span>
-        </div>
-        <i data-lucide="arrow-up-right" class="link-arrow"></i>
-      </a>
-      <a href="https://devblog.thebase.in/entry/work-happy" class="link-card" target="_blank" rel="noopener">
-        <div class="link-icon" style="background:#00A4DE">
-          <i data-lucide="file-text"></i>
-        </div>
-        <div class="link-text">
-          <span class="link-name">職場を明るくする</span>
-          <span class="link-desc">BASE Product Team Blog</span>
-        </div>
-        <i data-lucide="arrow-up-right" class="link-arrow"></i>
-      </a>
-    </div>
-  </section>
-
-  <!-- Products -->
-  <section class="apps-section" id="products">
-    <div class="apps-header">
-      <h2 class="section-title">Products</h2>
-      <span class="apps-count">24 projects</span>
-    </div>
-    <div class="apps-list">
-      <!-- PokeFit -->
-      <a href="https://pokefit.club/" class="app-card" target="_blank" rel="noopener">
-        <div class="app-img"><img src="/img/pokefit.png" alt="PokeFit"></div>
-        <div class="app-body">
-          <span class="badge badge-green">Web App</span>
-          <h3 class="app-title">PokeFit</h3>
-          <p class="app-desc">Find the Pok&eacute;mon closest in height and weight to you.</p>
-        </div>
-      </a>
-      <!-- jumpkabu -->
-      <a href="https://jumpkabu.1o6.workers.dev/" class="app-card" target="_blank" rel="noopener">
-        <div class="app-img"><img src="/img/jumpkabu.png" alt="Jumpkabu"></div>
-        <div class="app-body">
-          <span class="badge badge-green">Web App</span>
-          <h3 class="app-title">Jumpkabu</h3>
-          <p class="app-desc">A free-to-play stock game where Weekly Sh&#333;nen Jump series' prices move with their table-of-contents order.</p>
-        </div>
-      </a>
-      <!-- telemise -->
-      <a href="https://telemise.1o6.workers.dev/" class="app-card" target="_blank" rel="noopener">
-        <div class="app-img"><img src="/img/telemise.png" alt="telemise"></div>
-        <div class="app-body">
-          <span class="badge badge-green">Web App</span>
-          <h3 class="app-title">telemise</h3>
-          <p class="app-desc">Find restaurants featured on Japanese TV shows by area, cuisine, program, and air date.</p>
-        </div>
-      </a>
-      <!-- Git First Commit -->
-      <a href="https://git-first-commit.1o6.workers.dev/" class="app-card" target="_blank" rel="noopener">
-        <div class="app-img"><img src="/img/git-first-commit.png" alt="git-first-commit"></div>
-        <div class="app-body">
-          <span class="badge badge-green">Web App</span>
-          <h3 class="app-title">Git First Commit</h3>
-          <p class="app-desc">Find the first commit of any GitHub repository.</p>
-        </div>
-      </a>
-      <!-- Game House -->
-      <a href="https://game-house.1o6.workers.dev/" class="app-card" target="_blank" rel="noopener">
-        <div class="app-img"><img src="/img/game-house.jpeg" alt="game-house"></div>
-        <div class="app-body">
-          <span class="badge badge-green">Web App</span>
-          <h3 class="app-title">Game House</h3>
-          <p class="app-desc">Curate participatory game streams on YouTube, TwitCasting, and Openrec.</p>
-        </div>
-      </a>
-      <!-- iyashi -->
-      <a href="https://github.com/Doarakko/iyashi-edge" class="app-card" target="_blank" rel="noopener">
-        <div class="app-img"><img src="/img/iyashi.gif" alt="iyashi"></div>
-        <div class="app-body">
-          <span class="badge badge-green">Slack Bot</span>
-          <h3 class="app-title">iyashi</h3>
-          <p class="app-desc">Slack bot that randomly returns the pictures of animals you posted. When you post a picture of an animal, it will be automatically classified and registered.</p>
-        </div>
-      </a>
-      <!-- release-party -->
-      <a href="https://github.com/Doarakko/release-party" class="app-card" target="_blank" rel="noopener">
-        <div class="app-img"><img src="/img/release-party.gif" alt="release-party"></div>
-        <div class="app-body">
-          <span class="badge badge-gray">IoT</span>
-          <h3 class="app-title">release-party</h3>
-          <p class="app-desc">Trigger the Slack message to light up the SwitchBot Color Bulb.</p>
-        </div>
-      </a>
-      <!-- Kagoole Bot -->
-      <a href="https://x.com/kagoole" class="app-card" target="_blank" rel="noopener">
-        <div class="app-img"><img src="/img/kagoole-twitter.png" alt="Kagoole"></div>
-        <div class="app-body">
-          <span class="badge badge-green">Twitter Bot</span>
-          <h3 class="app-title">Kagoole</h3>
-          <p class="app-desc">Tweet when new Kaggle competition is launched.</p>
-        </div>
-      </a>
-      <!-- draw-action -->
-      <a href="https://github.com/Doarakko/draw-action" class="app-card" target="_blank" rel="noopener">
-        <div class="app-img"><img src="/img/draw-action.gif" alt="draw-action"></div>
-        <div class="app-body">
-          <span class="badge badge-gray">GitHub Actions</span>
-          <h3 class="app-title">draw-action</h3>
-          <p class="app-desc">Draw Yu-Gi-Oh! Card on GitHub issue.</p>
-        </div>
-      </a>
-      <!-- bigburger -->
-      <a href="https://github.com/Doarakko/bigburger" class="app-card" target="_blank" rel="noopener">
-        <div class="app-img"><img src="/img/bigburger.gif" alt="bigburger"></div>
-        <div class="app-body">
-          <span class="badge badge-gray">CLI</span>
-          <h3 class="app-title">bigburger</h3>
-          <p class="app-desc">Command line tool displayed big burger with toppings.</p>
-        </div>
-      </a>
-      <!-- Gokigen Uranai -->
-      <a href="https://gokigen-uranai.1o6.workers.dev/" class="app-card" target="_blank" rel="noopener">
-        <div class="app-img"><img src="/img/gokigen-uranai.png" alt="Gokigen Uranai"></div>
-        <div class="app-body">
-          <span class="badge badge-green">Web App</span>
-          <h3 class="app-title">Gokigen Uranai</h3>
-          <p class="app-desc">Pick the best fortune of the day from multiple horoscope sources.</p>
-        </div>
-      </a>
-      <!-- pokebest -->
-      <a href="https://pokebest.1o6.workers.dev/" class="app-card" target="_blank" rel="noopener">
-        <div class="app-img"><img src="/img/pokebest.png" alt="pokebest"></div>
-        <div class="app-body">
-          <span class="badge badge-green">Web App</span>
-          <h3 class="app-title">pokebest</h3>
-          <p class="app-desc">Build a party of your favourite Pok&eacute;mon and share it.</p>
-        </div>
-      </a>
-      <!-- otonaguy -->
-      <a href="https://github.com/Doarakko/otonaguy" class="app-card" target="_blank" rel="noopener">
-        <div class="app-img"><img src="/img/otonaguy.png" alt="otonaguy"></div>
-        <div class="app-body">
-          <span class="badge badge-gray">Chrome Extension</span>
-          <h3 class="app-title">otonaguy</h3>
-          <p class="app-desc">A Chrome extension that converts prices on web pages into random currencies or hides them entirely. Stop worrying about the price — just buy them all!</p>
-        </div>
-      </a>
-      <!-- japanese-company-extraction -->
-      <a href="https://github.com/Doarakko/japanese-company-extraction" class="app-card" target="_blank" rel="noopener">
-        <div class="app-img"><img src="/img/japanese-company-extraction.png" alt="japanese-company-extraction"></div>
-        <div class="app-body">
-          <span class="badge badge-gray">Prototype</span>
-          <h3 class="app-title">japanese-company-extraction</h3>
-          <p class="app-desc">API that extracts Japanese company names from text.</p>
-        </div>
-      </a>
-      <!-- action-switchbot -->
-      <a href="https://github.com/Doarakko/action-switchbot" class="app-card" target="_blank" rel="noopener">
-        <div class="app-img"><img src="/img/action-switchbot.png" alt="action-switchbot"></div>
-        <div class="app-body">
-          <span class="badge badge-gray">IoT</span>
-          <h3 class="app-title">action-switchbot</h3>
-          <p class="app-desc">Operate SwitchBot using GitHub Actions.</p>
-        </div>
-      </a>
-      <!-- tvshow -->
-      <a href="https://github.com/Doarakko/tvshow" class="app-card" target="_blank" rel="noopener">
-        <div class="app-img"><img src="/img/tvshow.png" alt="tvshow"></div>
-        <div class="app-body">
-          <span class="badge badge-gray">CLI</span>
-          <h3 class="app-title">tvshow</h3>
-          <p class="app-desc">Display Japanese TV schedules in the terminal.</p>
-        </div>
-      </a>
-      <!-- draw-edge -->
-      <a href="https://github.com/Doarakko/draw-edge" class="app-card" target="_blank" rel="noopener">
-        <div class="app-img"><img src="/img/draw-edge.png" alt="draw-edge"></div>
-        <div class="app-body">
-          <span class="badge badge-green">Slack Bot</span>
-          <h3 class="app-title">draw-edge</h3>
-          <p class="app-desc">Slack bot that draws a random Yu-Gi-Oh! card.</p>
-        </div>
-      </a>
-      <!-- action-lgtmoon -->
-      <a href="https://github.com/Doarakko/action-lgtmoon" class="app-card" target="_blank" rel="noopener">
-        <div class="app-img"><img src="/img/action-lgtmoon.gif" alt="action-lgtmoon"></div>
-        <div class="app-body">
-          <span class="badge badge-gray">GitHub Actions</span>
-          <h3 class="app-title">action-lgtmoon</h3>
-          <p class="app-desc">Post LGTM image on GitHub Issue and Pull request.</p>
-        </div>
-      </a>
-      <!-- draw -->
-      <a href="https://github.com/Doarakko/draw" class="app-card" target="_blank" rel="noopener">
-        <div class="app-img"><img src="/img/draw.gif" alt="draw"></div>
-        <div class="app-body">
-          <span class="badge badge-gray">CLI</span>
-          <h3 class="app-title">draw</h3>
-          <p class="app-desc">Draw Yu-Gi-Oh! Card.</p>
-        </div>
-      </a>
-      <!-- kankichi -->
-      <a href="https://github.com/Doarakko/kankichi" class="app-card" target="_blank" rel="noopener">
-        <div class="app-img"><img src="/img/kankichi.png" alt="kankichi"></div>
-        <div class="app-body">
-          <span class="badge badge-gray">IoT</span>
-          <h3 class="app-title">kankichi</h3>
-          <p class="app-desc">Detect changes in the number of objects and notify Slack when sweets arrive in the pantry.</p>
-        </div>
-      </a>
-      <!-- kon -->
-      <a href="https://github.com/Doarakko/kon" class="app-card" target="_blank" rel="noopener">
-        <div class="app-img"><img src="/img/kon.gif" alt="kon"></div>
-        <div class="app-body">
-          <span class="badge badge-gray">CLI</span>
-          <h3 class="app-title">kon</h3>
-          <p class="app-desc">Display fox image in the terminal.</p>
-        </div>
-      </a>
-      <!-- vector-text-similarity-search -->
-      <a href="https://github.com/Doarakko/vector-text-similarity-search" class="app-card" target="_blank" rel="noopener">
-        <div class="app-img"><img src="/img/vector-text-similarity-search.png" alt="vector-text-similarity-search"></div>
-        <div class="app-body">
-          <span class="badge badge-gray">Prototype</span>
-          <h3 class="app-title">vector-text-similarity-search</h3>
-          <p class="app-desc">Search for similar documents using Elasticsearch and BERT.</p>
-        </div>
-      </a>
-      <!-- 15. Kagoogle Web App (Discontinued) -->
-      <div class="app-card discontinued">
-        <div class="app-img"><img src="/img/kagoole.jpg" alt="Kagoogle"></div>
-        <div class="app-body">
-          <div class="app-badges">
-            <span class="badge badge-green">Web App</span>
-            <span class="badge badge-discontinued">Discontinued</span>
+    <section id="products">
+      <h2 class="section-title">More things I made <span class="count">21</span></h2>
+      <div class="mini">
+        <a href="https://git-first-commit.1o6.workers.dev/" class="tile card" target="_blank" rel="noopener">
+          <img src="/img/git-first-commit.png" alt="Git First Commit" class="card-img" loading="lazy">
+          <div class="card-body">
+            <span class="card-kind">Web App</span>
+            <h3 class="card-title">Git First Commit</h3>
+            <p class="card-desc">Find the first commit of any GitHub repository.</p>
           </div>
-          <h3 class="app-title">Kagoole</h3>
-          <p class="app-desc">Search kaggle competitions and solutions based on data and predict type, evaluation metric, etc.</p>
+        </a>
+        <a href="https://game-house.1o6.workers.dev/" class="tile card" target="_blank" rel="noopener">
+          <img src="/img/game-house.jpeg" alt="Game House" class="card-img" loading="lazy">
+          <div class="card-body">
+            <span class="card-kind">Web App</span>
+            <h3 class="card-title">Game House</h3>
+            <p class="card-desc">Curate participatory game streams on YouTube, TwitCasting, and Openrec.</p>
+          </div>
+        </a>
+        <a href="https://github.com/Doarakko/iyashi-edge" class="tile card" target="_blank" rel="noopener">
+          <img src="/img/iyashi.gif" alt="iyashi" class="card-img" loading="lazy">
+          <div class="card-body">
+            <span class="card-kind">Slack Bot</span>
+            <h3 class="card-title">iyashi</h3>
+            <p class="card-desc">Slack bot that randomly returns the pictures of animals you posted. When you post a picture of an animal, it will be automatically classified and registered.</p>
+          </div>
+        </a>
+        <a href="https://github.com/Doarakko/release-party" class="tile card" target="_blank" rel="noopener">
+          <img src="/img/release-party.gif" alt="release-party" class="card-img" loading="lazy">
+          <div class="card-body">
+            <span class="card-kind">IoT</span>
+            <h3 class="card-title">release-party</h3>
+            <p class="card-desc">Trigger the Slack message to light up the SwitchBot Color Bulb.</p>
+          </div>
+        </a>
+        <a href="https://x.com/kagoole" class="tile card" target="_blank" rel="noopener">
+          <img src="/img/kagoole-twitter.png" alt="Kagoole" class="card-img" loading="lazy">
+          <div class="card-body">
+            <span class="card-kind">X Bot</span>
+            <h3 class="card-title">Kagoole</h3>
+            <p class="card-desc">Tweet when new Kaggle competition is launched.</p>
+          </div>
+        </a>
+        <a href="https://github.com/Doarakko/draw-action" class="tile card" target="_blank" rel="noopener">
+          <img src="/img/draw-action.gif" alt="draw-action" class="card-img" loading="lazy">
+          <div class="card-body">
+            <span class="card-kind">GitHub Actions</span>
+            <h3 class="card-title">draw-action</h3>
+            <p class="card-desc">Draw Yu-Gi-Oh! Card on GitHub issue.</p>
+          </div>
+        </a>
+        <a href="https://github.com/Doarakko/bigburger" class="tile card" target="_blank" rel="noopener">
+          <img src="/img/bigburger.gif" alt="bigburger" class="card-img" loading="lazy">
+          <div class="card-body">
+            <span class="card-kind">CLI</span>
+            <h3 class="card-title">bigburger</h3>
+            <p class="card-desc">Command line tool displayed big burger with toppings.</p>
+          </div>
+        </a>
+        <a href="https://gokigen-uranai.1o6.workers.dev/" class="tile card" target="_blank" rel="noopener">
+          <img src="/img/gokigen-uranai.png" alt="Gokigen Uranai" class="card-img" loading="lazy">
+          <div class="card-body">
+            <span class="card-kind">Web App</span>
+            <h3 class="card-title">Gokigen Uranai</h3>
+            <p class="card-desc">Pick the best fortune of the day from multiple horoscope sources.</p>
+          </div>
+        </a>
+        <a href="https://pokebest.1o6.workers.dev/" class="tile card" target="_blank" rel="noopener">
+          <img src="/img/pokebest.png" alt="pokebest" class="card-img" loading="lazy">
+          <div class="card-body">
+            <span class="card-kind">Web App</span>
+            <h3 class="card-title">pokebest</h3>
+            <p class="card-desc">Build a party of your favourite Pok&eacute;mon and share it.</p>
+          </div>
+        </a>
+        <a href="https://github.com/Doarakko/otonaguy" class="tile card" target="_blank" rel="noopener">
+          <img src="/img/otonaguy.png" alt="otonaguy" class="card-img" loading="lazy">
+          <div class="card-body">
+            <span class="card-kind">Chrome Extension</span>
+            <h3 class="card-title">otonaguy</h3>
+            <p class="card-desc">A Chrome extension that converts prices on web pages into random currencies or hides them entirely. Stop worrying about the price — just buy them all!</p>
+          </div>
+        </a>
+        <a href="https://github.com/Doarakko/japanese-company-extraction" class="tile card" target="_blank" rel="noopener">
+          <img src="/img/japanese-company-extraction.png" alt="japanese-company-extraction" class="card-img" loading="lazy">
+          <div class="card-body">
+            <span class="card-kind">Prototype</span>
+            <h3 class="card-title">japanese-company-extraction</h3>
+            <p class="card-desc">API that extracts Japanese company names from text.</p>
+          </div>
+        </a>
+        <a href="https://github.com/Doarakko/action-switchbot" class="tile card" target="_blank" rel="noopener">
+          <img src="/img/action-switchbot.png" alt="action-switchbot" class="card-img" loading="lazy">
+          <div class="card-body">
+            <span class="card-kind">IoT</span>
+            <h3 class="card-title">action-switchbot</h3>
+            <p class="card-desc">Operate SwitchBot using GitHub Actions.</p>
+          </div>
+        </a>
+        <a href="https://github.com/Doarakko/tvshow" class="tile card" target="_blank" rel="noopener">
+          <img src="/img/tvshow.png" alt="tvshow" class="card-img" loading="lazy">
+          <div class="card-body">
+            <span class="card-kind">CLI</span>
+            <h3 class="card-title">tvshow</h3>
+            <p class="card-desc">Display Japanese TV schedules in the terminal.</p>
+          </div>
+        </a>
+        <a href="https://github.com/Doarakko/draw-edge" class="tile card" target="_blank" rel="noopener">
+          <img src="/img/draw-edge.png" alt="draw-edge" class="card-img" loading="lazy">
+          <div class="card-body">
+            <span class="card-kind">Slack Bot</span>
+            <h3 class="card-title">draw-edge</h3>
+            <p class="card-desc">Slack bot that draws a random Yu-Gi-Oh! card.</p>
+          </div>
+        </a>
+        <a href="https://github.com/Doarakko/action-lgtmoon" class="tile card" target="_blank" rel="noopener">
+          <img src="/img/action-lgtmoon.gif" alt="action-lgtmoon" class="card-img" loading="lazy">
+          <div class="card-body">
+            <span class="card-kind">GitHub Actions</span>
+            <h3 class="card-title">action-lgtmoon</h3>
+            <p class="card-desc">Post LGTM image on GitHub Issue and Pull request.</p>
+          </div>
+        </a>
+        <a href="https://github.com/Doarakko/draw" class="tile card" target="_blank" rel="noopener">
+          <img src="/img/draw.gif" alt="draw" class="card-img" loading="lazy">
+          <div class="card-body">
+            <span class="card-kind">CLI</span>
+            <h3 class="card-title">draw</h3>
+            <p class="card-desc">Draw Yu-Gi-Oh! Card.</p>
+          </div>
+        </a>
+        <a href="https://github.com/Doarakko/kankichi" class="tile card" target="_blank" rel="noopener">
+          <img src="/img/kankichi.png" alt="kankichi" class="card-img" loading="lazy">
+          <div class="card-body">
+            <span class="card-kind">IoT</span>
+            <h3 class="card-title">kankichi</h3>
+            <p class="card-desc">Detect changes in the number of objects and notify Slack when sweets arrive in the pantry.</p>
+          </div>
+        </a>
+        <a href="https://github.com/Doarakko/kon" class="tile card" target="_blank" rel="noopener">
+          <img src="/img/kon.gif" alt="kon" class="card-img" loading="lazy">
+          <div class="card-body">
+            <span class="card-kind">CLI</span>
+            <h3 class="card-title">kon</h3>
+            <p class="card-desc">Display fox image in the terminal.</p>
+          </div>
+        </a>
+        <a href="https://github.com/Doarakko/vector-text-similarity-search" class="tile card" target="_blank" rel="noopener">
+          <img src="/img/vector-text-similarity-search.png" alt="vector-text-similarity-search" class="card-img" loading="lazy">
+          <div class="card-body">
+            <span class="card-kind">Prototype</span>
+            <h3 class="card-title">vector-text-similarity-search</h3>
+            <p class="card-desc">Search for similar documents using Elasticsearch and BERT.</p>
+          </div>
+        </a>
+        <div class="tile card ended">
+          <img src="/img/kagoole.jpg" alt="Kagoole" class="card-img" loading="lazy">
+          <div class="card-body">
+            <span class="card-kind">Web App · Discontinued</span>
+            <h3 class="card-title">Kagoole</h3>
+            <p class="card-desc">Search kaggle competitions and solutions based on data and predict type, evaluation metric, etc.</p>
+          </div>
+        </div>
+        <div class="tile card ended">
+          <img src="/img/kaggle-calendar.jpg" alt="Kaggle Calendar" class="card-img" loading="lazy">
+          <div class="card-body">
+            <span class="card-kind">Web App · Discontinued</span>
+            <h3 class="card-title">Kaggle Calendar</h3>
+            <p class="card-desc">Kaggle Google Calendar.</p>
+          </div>
         </div>
       </div>
-      <!-- 16. Kaggle Calendar (Discontinued) -->
-      <div class="app-card discontinued">
-        <div class="app-img"><img src="/img/kaggle-calendar.jpg" alt="Kaggle Calendar"></div>
-        <div class="app-body">
-          <div class="app-badges">
-            <span class="badge badge-green">Web App</span>
-            <span class="badge badge-discontinued">Discontinued</span>
-          </div>
-          <h3 class="app-title">Kaggle Calendar</h3>
-          <p class="app-desc">Kaggle Google Calendar.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+    </section>
+
+    <footer class="footer">&copy; 2019 Doarakko</footer>
   </main>
-
-  <!-- Footer -->
-  <footer class="footer">
-    <p class="footer-copy">&copy; 2019 Doarakko. All rights reserved.</p>
-  </footer>
-
-  <script>lucide.createIcons();</script>
 </body>
 </html>
